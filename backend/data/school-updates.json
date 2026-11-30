@@ -1,0 +1,23 @@
+[
+  {
+    "id": "0f4fa6a7-b67d-4f00-9394-09b3eb0c80e9",
+    "category": "Homework",
+    "title": "maths",
+    "details": "do exercise :2.4 full 2 times",
+    "date": "30/11/2026"
+  },
+  {
+    "id": "93503941-b067-4db4-86b3-461942d1fac1",
+    "category": "Fees",
+    "title": "Fee due date",
+    "details": "fee have to be paid before 24 december",
+    "date": "30/11/2026"
+  },
+  {
+    "id": "9dc2a9b9-83be-42f1-a001-f82567e316e2",
+    "category": "Homework",
+    "title": "telugu",
+    "details": "letters",
+    "date": "30/11/2026"
+  }
+]
