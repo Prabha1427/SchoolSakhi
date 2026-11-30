@@ -772,7 +772,10 @@ app.post("/api/tts", async (req, res) => {
     const audioFile = `schoolsakhi-${crypto.randomUUID()}.mp3`;
     audioPath = path.join(os.tmpdir(), audioFile);
 
-    await execFileAsync("py", [
+    const pythonCommand =
+  process.platform === "win32" ? "py" : "python3";
+
+await execFileAsync(pythonCommand, [
       "-m",
       "edge_tts",
       "--voice",

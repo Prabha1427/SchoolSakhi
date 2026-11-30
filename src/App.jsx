@@ -3,8 +3,9 @@ import { useEffect, useState } from "react";
 import "./App.css";
 import { createWorker } from "tesseract.js";
 import * as pdfjsLib from "pdfjs-dist";
-import pdfWorker from "pdfjs-dist/build/pdf.worker.min.mjs?url";
+import PdfWorker from "pdfjs-dist/build/pdf.worker.min.mjs?worker";
 
+pdfjsLib.GlobalWorkerOptions.workerPort = new PdfWorker();
 const initialUpdates = [
   {
     id: 1,
@@ -713,7 +714,7 @@ async function speakAnswer() {
     let extractedText = "";
 
     if (selectedFile.type === "application/pdf") {
-      pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorker;
+      
 
       const data = await selectedFile.arrayBuffer();
       const pdf = await pdfjsLib.getDocument({ data }).promise;
